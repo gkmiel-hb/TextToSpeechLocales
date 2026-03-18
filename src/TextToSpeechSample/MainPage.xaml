@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TextToSpeechSample.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Spacing="25"
+            Padding="30,0"
+            VerticalOptions="Center">
+
+            <Picker x:Name="localePicker" Title="Select a language"
+                    ItemDisplayBinding="{Binding Language}"
+                    SelectedIndexChanged="localePicker_SelectedIndexChanged" />
+
+            <Label x:Name="selectedLanguage"
+                FontSize="18"
+                HorizontalOptions="Center" />
+
+            <Entry x:Name="textToSpeakEntry"
+                   Placeholder="Enter text to speak"
+                   FontSize="18" />
+
+            <Button
+                Text="Speak"
+                Clicked="Button_Clicked"
+                HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
